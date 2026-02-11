@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardell-io</title>
+    <meta name="description" content="Local-first data tools, Legal Tech, and Reality-based solutions.">
+    
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* PORTFOLIO GRID */
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 4rem;
+        }
+        .project-card {
+            border: 1px solid #EBF2F6;
+            padding: 20px;
+            border-radius: 4px;
+            background: #fff;
+            transition: all 0.2s ease;
+        }
+        .project-card:hover {
+            border-color: #9EABB3;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        .project-title { margin: 0 0 10px 0; font-size: 1.8rem; font-weight: 700; }
+        .project-desc { font-size: 1.4rem; color: #50585D; margin-bottom: 15px; }
+        .tech-stack { font-size: 1.1rem; color: #9EABB3; text-transform: uppercase; letter-spacing: 0.5px; }
+
+        /* EMBED WRAPPER */
+        .linkedin-wrapper {
+            position: relative;
+            width: 100%;
+            height: 0;
+            padding-bottom: 130%; 
+            overflow: hidden;
+            border: 1px solid #EBF2F6;
+            border-radius: 4px;
+            background: #fff;
+        }
+        .ratio-tall { padding-bottom: 150%; }
+
+        .linkedin-wrapper iframe {
+            position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;
+        }
+
+        /* ICONS */
+        .gh-icon {
+            width: 16px; height: 16px; vertical-align: middle;
+            fill: #9EABB3; transition: fill 0.3s ease;
+        }
+        .post-meta a:hover .gh-icon { fill: #2E2E2E; }
+    </style>
+</head>
+<body class="home-template">
+
+    <header class="main-header no-cover">
+        <nav class="main-nav overlay clearfix">
+            <div style="float:right; transform: scale(0.85); transform-origin: right top;">
+                <script type="text/javascript" src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" data-name="bmc-button" data-slug="colby88carl" data-color="#5F7FFF" data-emoji="☕"  data-font="Cookie" data-text="Fuel the Logic" data-outline-color="#000000" data-font-color="#ffffff" data-coffee-color="#FFDD00" ></script>
+            </div>
+        </nav>
+        <div class="vertical">
+            <div class="main-header-content inner">
+                <h1 class="page-title">Colby Cardell</h1>
+                <h2 class="page-description">
+                      Local-First Data. Legal Tech. Veteran. <br>
+                      <em>"Shipping small, useful tools."</em>
+                </h2>
+            </div>
+        </div>
+        <a class="scroll-down icon-arrow-left" href="#content" data-offset="-45">
+            <span class="hidden">Scroll Down</span>
+        </a>
+    </header>
+
+    <main id="content" class="content" role="main">
+
+        <article class="post" style="border-bottom: none; padding-bottom: 0;">
+            <p style="font-size: 1.1em; border-left: 4px solid #3A4145; padding-left: 20px;">
+                I architect <strong>local-first analytics tools</strong> and <strong>legal-tech automation</strong>. 
+                My focus is high-performance utilities using DuckDB, Pandas, and Next.js. 
+                I value directness, candor, and executable solutions.
+            </p>
+        </article>
+
+        <h3 style="text-align: center; margin-bottom: 30px;">Engineering & Tools</h3>
+        
+        <div class="project-grid">
+            <div class="project-card">
+                <h4 class="project-title"><a href="https://github.com/xXBricksquadXx/Debt-Validation-Prompter" target="_blank">Debt Validation Prompter</a></h4>
+                <p class="project-desc">Agentic workflow for generating FDCPA-compliant debt validation requests.</p>
+                <div class="tech-stack">Vanilla JS • Legal-Tech</div>
+            </div>
+            <div class="project-card">
+                <h4 class="project-title"><a href="https://github.com/xXBricksquadXx/csv-studio-duckdb" target="_blank">CSV Studio</a></h4>
+                <p class="project-desc">DuckDB-powered analytics dashboard for lightning-fast CSV/XLSX processing.</p>
+                <div class="tech-stack">Streamlit • DuckDB</div>
+            </div>
+            <div class="project-card">
+                <h4 class="project-title"><a href="https://github.com/xXBricksquadXx/TN-Legal-RAG" target="_blank">TN Legal RAG</a></h4>
+                <p class="project-desc">RAG + evals specialized for TN open-records and legal workflows.</p>
+                <div class="tech-stack">Python • AI • RAG</div>
+            </div>
+            <div class="project-card">
+                <h4 class="project-title"><a href="https://github.com/xXBricksquadXx/pdf-signer-vue" target="_blank">PDF Signer</a></h4>
+                <p class="project-desc">Lean drag-and-drop signature placement workflow. No bloat.</p>
+                <div class="tech-stack">Vue.js • PDF-Lib</div>
+            </div>
+            <div class="project-card">
+                <h4 class="project-title"><a href="https://github.com/xXBricksquadXx/TN-unemployment-analysis" target="_blank">TN Data Analysis</a></h4>
+                <p class="project-desc">Deep dive analytics on local unemployment trends.</p>
+                <div class="tech-stack">Pandas • Jupyter</div>
+            </div>
+        </div>
+
+        <hr>
+
+        <h3 style="text-align: center; margin-bottom: 30px;">The Logic Log</h3>
+
+        <article class="post">
+            <header class="post-header">
+                <h2 class="post-title">Tennessee's Infrastructure Play Hook</h2>
+            </header>
+            <section class="post-excerpt">
+                <div class="linkedin-wrapper">
+                    <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7424876346981396480?collapsed=1" allowfullscreen="" title="Embedded post"></iframe>
+                </div>
+            </section>
+            <footer class="post-meta">
+                <img class="author-thumb" src="socials.png" alt="Colby Cardell">
+                <a href="https://github.com/xXBricksquadXx">Colby Cardell</a>
+                <a href="https://github.com/xXBricksquadXx" target="_blank" aria-label="GitHub">
+                    <svg class="gh-icon" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+                </a>
+                <time class="post-date">11 Feb 2026</time>
+            </footer>
+        </article>
+
+        <article class="post">
+            <header class="post-header">
+                <h2 class="post-title">Directness, Candor, and Efficiency</h2>
+            </header>
+            <section class="post-excerpt">
+                <div class="linkedin-wrapper">
+                    <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7427044942587547648?collapsed=1" allowfullscreen="" title="Embedded post"></iframe>
+                </div>
+            </section>
+            <footer class="post-meta">
+                <img class="author-thumb" src="socials.png" alt="Colby Cardell">
+                <a href="https://github.com/xXBricksquadXx">Colby Cardell</a>
+                <a href="https://github.com/xXBricksquadXx" target="_blank" aria-label="GitHub"><svg class="gh-icon" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+                <time class="post-date">11 Feb 2026</time>
+            </footer>
+        </article>
+
+        <article class="post">
+            <section class="post-excerpt">
+                <div class="linkedin-wrapper ratio-tall">
+                    <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7420802955559313408?collapsed=1" allowfullscreen="" title="Embedded post"></iframe>
+                </div>
+            </section>
+            <footer class="post-meta">
+                <img class="author-thumb" src="socials.png" alt="Colby Cardell">
+                <a href="https://github.com/xXBricksquadXx">Colby Cardell</a>
+                <a href="https://github.com/xXBricksquadXx" target="_blank" aria-label="GitHub"><svg class="gh-icon" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+                <time class="post-date">11 Feb 2026</time>
+            </footer>
+        </article>
+
+        <article class="post">
+            <section class="post-excerpt">
+                <div class="linkedin-wrapper">
+                    <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7419795445045956608?collapsed=1" allowfullscreen="" title="Embedded post"></iframe>
+                </div>
+            </section>
+            <footer class="post-meta">
+                <img class="author-thumb" src="socials.png" alt="Colby Cardell">
+                <a href="https://github.com/xXBricksquadXx">Colby Cardell</a>
+                <a href="https://github.com/xXBricksquadXx" target="_blank" aria-label="GitHub"><svg class="gh-icon" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+                <time class="post-date">11 Feb 2026</time>
+            </footer>
+        </article>
+
+        <article class="post">
+            <section class="post-excerpt">
+                <div class="linkedin-wrapper">
+                    <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7412182970981122049?collapsed=1" allowfullscreen="" title="Embedded post"></iframe>
+                </div>
+            </section>
+            <footer class="post-meta">
+                <img class="author-thumb" src="socials.png" alt="Colby Cardell">
+                <a href="https://github.com/xXBricksquadXx">Colby Cardell</a>
+                <a href="https://github.com/xXBricksquadXx" target="_blank" aria-label="GitHub"><svg class="gh-icon" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+                <time class="post-date">11 Feb 2026</time>
+            </footer>
+        </article>
+
+    </main>
+
+    <footer class="site-footer clearfix">
+        <section class="copyright"><a href="/">Colby Cardell</a> &copy; 2026</section>
+        <section class="poweredby">Published via GitLab Pages</section>
+    </footer>
+
+    <script type="module">
+        const scrollLink = document.querySelector('.scroll-down');
+        if(scrollLink) {
+            scrollLink.addEventListener('click', (e) => {
+                e.preventDefault();
+                document.querySelector('#content').scrollIntoView({ behavior: 'smooth' });
+            });
+        }
+    </script>
+</body>
+</html>
